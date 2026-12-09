@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #020014, #0b062b, #140c3d);
+    color: white;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.stars {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.moon {
+    position: fixed;
+    top: 50px;
+    right: 40px;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #fffdd0;
+    box-shadow: 0 0 40px #fff8b8;
+    z-index: 0;
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.judul {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+    text-shadow: 0 0 15px #ffd7ff;
+}
+
+.sub {
+    color: #d0c8ff;
+    margin-bottom: 40px;
+}
+
+.kartu {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 18px;
+    padding: 24px;
+    margin-bottom: 22px;
+}
+
+.kartu h2 {
+    margin-bottom: 12px;
+    color: #ffe6ff;
+}
+
+.kartu p {
+    color: #e4e0ff;
+    line-height: 1.7;
+}
